@@ -2,10 +2,26 @@
 
 Florida Building Attributes GPT is designed to identify basic building attributes from aerial and street-level images, with a focus on buildings in Florida.
 
-https://chatgpt.com/g/g-689f867ede3481919e5f7060171d0936-florida-building-attributes
+## Update: Migration to a ChatGPT Plugin (11 December 2026)
+
+OpenAI retired custom GPTs on 11 December 2026 and replaced them with plugins. The GPT link below may stop working. OpenAI plans to redirect old GPT links to the new plugin, but only for users who already have access to the plugin.
+
+The GPT has been migrated to a ChatGPT plugin. The GPT's instructions and reference files now form a skill inside the plugin. The full plugin package is available in this repository:
+
+`Florida Building Attributes.zip`
+
+How to use the plugin:
+
+- **In ChatGPT:** Install the plugin from the zip file, then select it with `@` in the message box. Plugin upload and use depend on your ChatGPT plan and workspace settings.
+- **Without ChatGPT plugins:** Open the zip file and use the skill instructions with any AI assistant that accepts images.
+
+The plugin keeps the same inputs, attributes and output table described below. The original GPT description is kept for the record.
 
 **Created: December 4, 2025**
 Florida Building Attributes GPT was created on December 4, 2025, when GPT-5.1 was the current ChatGPT generation. The specific model configuration used by the custom GPT at the time of creation was not independently verified.
+
+Original GPT link (retired on 11 December 2026):
+https://chatgpt.com/g/g-689f867ede3481919e5f7060171d0936-florida-building-attributes
 
 ## How It Works
 
